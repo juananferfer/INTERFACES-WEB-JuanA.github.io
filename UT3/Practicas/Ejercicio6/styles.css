@@ -1,0 +1,10 @@
+.cuadrado {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(to right, red, blue);
+    position: relative;
+}
+
+.cuadrado:hover {
+    background: linear-gradient(to right, blue, purple);
+}
